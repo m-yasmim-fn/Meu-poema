@@ -1,0 +1,47 @@
+img{
+    display: block;
+    margin-left: auto;
+    margin-right:0 ;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+h1{
+background-color: rgb(240, 143, 23);
+padding-left: 10px;
+}
+a{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: rgb(242, 139, 12);
+    color:white;
+    text-decoration: none;
+    font-family: Arial,sans-serif;
+    font-weight: bold;
+    border-radius:8px ;
+}
+a:hover{
+    background-color:rgb(128, 192, 232);
+}
+body{
+    background-color: rgb(243, 203, 44);
+    margin: 0;
+    padding: 20px;
+
+}
+p{
+    color:rgb(18, 18, 8);
+
+}
+img{
+    position:absolute;
+    top:3px;
+    right:3px;
+    border-radius:15px ;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+
+}
+.fim{
+    text-align: center;
+}
